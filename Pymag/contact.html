@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <title>Contact Us</title>
+  
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+  <!--header-->
+  <header class="header">
+    <div class="header-content">
+      <a href="index.html"><img src="pics/logo.png" alt="Pymag+Curtin" class="logo" /></a>
+      <nav class="nav">
+        <a href="pymag.html">Textile Effects </a>
+        <a href="curtin.html">Leather Auxiliaries</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Company</a>
+        <a href="#">Investors</a>
+        <a href="#">Latest</a>
+      </nav>
+      <a href="contact.html"> <button class="contact-btn">Contact us ➜</button></a>
+    </div>
+  </header>
+
+  <div class="contact-header">
+    <h1>Contact</h1>
+  </div>
+
+  <div class="form-container">
+    <h2>Email us</h2>
+    <form>
+      <label for="enquiry">Enquiring About</label>
+      <select id="enquiry" name="enquiry" required>
+        <option value="">-None-</option>
+        <option value="textile">Textile Effects</option>
+        <option value="leather">Leather Auxiliaries</option>
+      </select>
+
+    <label for="first-name">First Name <span class="required-star">*</span></label>
+      <input type="text" id="first-name" name="first-name" required />
+
+      <label for="last-name">Last Name <span class="required-star">*</span></label>
+      <input type="text" id="last-name" name="last-name" required />
+
+      <label for="company">Company <span class="required-star">*</span></label>
+      <input type="text" id="company" name="company" required />
+
+      <label for="phone">Phone Number <span class="required-star">*</span></label>
+      <input type="text" id="phone" name="phone" required />
+
+      <label for="email">Email Address <span class="required-star">*</span></label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="country">Country <span class="required-star">*</span></label>
+      <input type="text" id="country" name="country" required />
+
+      <label for="message">Message <span class="required-star">*</span></label>
+      <textarea id="message" name="message" required></textarea>
+
+<label class="checkbox-container">
+    <input type="checkbox" id="privacy" name="privacy" required />
+    <span class="custom-check"></span>
+       <p>
+         At <strong>Pymag</strong><b style="margin: 0 7px;">+</b><strong>Curtin</strong> we take your privacy seriously and will only use your personal information to provide the products and services you have requested from us. If you consent to us collecting and storing your data for that reason please tick the checkbox. For more information please view our Privacy Policy.
+        </p>
+</label>
+
+
+      <button type="submit">Submit →</button>
+    </form>
+  </div>
+
+
+
+
+  <!--footer-->
+ <!-- Social Media Section -->
+<section class="social-section">
+  <!--<img src="pics/logo.png" alt="Pymag & Curtin Logo" class="social-logo" />-->
+  <p class="social-title"><b>Pymag</b><b style="margin: 0 7px;">+</b><b>Curtin</b> on Social Media</p>
+  <div class="social-icons">
+    <div class="social-icon"><img src="pics/Linkedin.png" alt="LinkedIn" /><span class="social-label">LinkedIn</span></div>
+      <div class="social-icon"><img src="pics/Youtube.png" alt="YouTube" /><span class="social-label">YouTube</span></div>
+      <div class="social-icon"><img src="pics/Instagram.png" alt="Instagram" /><span class="social-label">Instagram</span></div>
+      <div class="social-icon"><img src="pics/Facebook.png" alt="Facebook" /><span class="social-label">Facebook</span></div>
+      <div class="social-icon"><img src="pics/X.png" alt="X" /><span class="social-label">X</span></div>
+      <div class="social-icon"><img src="pics/Wechat.png" alt="WeChat" /><span class="social-label">WeChat</span></div>
+    </div>
+</section>
+
+  <!-- Gray Footer Section -->
+<div class="footer-accurate">
+  <div class="footer-cols-wrapper">
+    <div class="footer-col company">
+      <div class="footer-heading">Company</div>
+      <div>Career</div>
+      <div>Media</div>
+      <div>Sustainability</div>
+      <div>About</div>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-heading">Industries</div>
+      <a href="pymag.html">Textile Effects</a>
+      <a href="curtin.html">Leather Auxiliaries</a>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-heading">Information</div>
+      <div>Latest News</div>
+      <div>Multimedia</div>
+      <div>Publications</div>
+      <div>Locations</div>
+    </div>
+
+    <div class="footer-col service">
+      <div class="footer-heading">Service</div>
+      <div>Compliance Hotline</div>
+      <div>Data Protection</div>
+      <div>Procurement</div>
+    </div>
+  </div>
+
+  <div class="footer-note">
+  <div class="copyright-left">
+    <p>Copyright © <strong>Pymag</strong><b style="margin: 0 7px;">+</b><strong>Curtin</strong> 2024. All rights reserved</p>
+  </div>
+ <div class="info-right">
+  <p>
+    <a href="cinfo.html">Company Information</a>&nbsp;•&nbsp;
+    <a href="gp.html">General Purchasing Conditions</a>&nbsp;•&nbsp;
+    <a href="privacy-policy.html">Privacy Policy</a>&nbsp;•&nbsp;
+    <a href="legal.html">Legal Notice</a>
+  </p>
+</div>
+
+</div>
+
+<script>
+  const footer = document.querySelector('.site-footer');
+
+  const footerObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        footer.classList.add('visible');
+      }
+    });
+  }, {
+    threshold: 0.1
+  });
+
+  if (footer) {
+    footerObserver.observe(footer);
+  }
+
+// Header shrink effect
+const header = document.querySelector('.header');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      header.classList.add('shrink');
+    } else {
+      header.classList.remove('shrink');
+    }
+  });
+</script>
+
+
+</body>
+</html>

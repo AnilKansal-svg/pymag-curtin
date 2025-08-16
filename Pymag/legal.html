@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <title>Legal Notice</title>
+  
+  <link rel="stylesheet" href="legal.css" />
+</head>
+<body>
+  <!--header-->
+  <header class="header">
+    <div class="header-content">
+      <a href="index.html"><img src="pics/logo.png" alt="Pymag+Curtin" class="logo" /></a>
+      <nav class="nav">
+        <a href="pymag.html">Textile Effects </a>
+        <a href="curtin.html">Leather Auxiliaries</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Company</a>
+        <a href="#">Investors</a>
+        <a href="#">Latest</a>
+      </nav>
+      <a href="contact.html"> <button class="contact-btn">Contact us ➜</button></a>
+    </div>
+  </header>
+
+  <div class="legal-header">
+    <h1>Legal Notice</h1>
+  </div>
+
+  <!--text-->
+
+  <div class="legal-section">
+  <p>
+    The information on this website is purely for the purpose of presenting our company (see company information) and our products and services. Certain statements may not be applicable in all geographical regions. Product associated claims may differ based upon government requirements. Our information is based on our present knowledge and experience to the best of our knowledge. However, it implies no liability or other legal responsibility on our part and we expressly disclaim any representations and warranties of any kind, in particular as to completeness, accuracy and continuous availability. No warranty, whether express or implied, or guarantee in the legal sense, regarding our products and services is intended or implied.
+  </p>
+  <p>
+    We recommend that you seek professional verification of any information obtained from this website before using it. Users of this website agree to access the website and its content at their own risk. We do not assume liability for damage of any kind or nature incurred in connection with the use of this website, provided that we did not intentionally cause such damage and no further mandatory liability exists on our part.
+  </p>
+
+  <h2>COPYRIGHT AND INTELLECTUAL PROPERTY RIGHTS</h2>
+
+  <p>
+    The content of this website, in particular all texts, images, graphics, logos, webteam images, sound, video and animated files, as well as their arrangement (herein “Content”), are subject to copyright law and other laws protecting intellectual property.
+  </p>
+  <p>
+    The Content may not be duplicated, disseminated, modified and/or made available to the public unless permitted under applicable copyright laws. In particular, use of the Content on other websites is prohibited. Copies of the Content for private use must reference our copyright.
+  </p>
+  <p>
+    Hyperlinks may only be set up to this website after receiving our prior consent. To obtain such consent, please refer to the contact person for this website named in the “Company Information”.
+  </p>
+  <p>
+    This website does not grant any right of use to intellectual property rights, i.e. trademarks and patents. Without explicit written permission, such use, including without limitation commercial use, is prohibited and constitutes a breach of applicable law.
+  </p>
+  <p>
+    Unless otherwise marked or in any other way identifiable, all brands and logos mentioned or used on this website are legally protected trademarks of the Pymag+Curtin, irrespective whether or not marked with the symbol ®. This particularly applies for the trade name Pymag+Curtin.
+  </p>
+
+  <p>© <strong>Pymag</strong><b style="margin: 0 7px;">+</b><strong>Curtin LLP</strong>, issued October, 2020</p>
+</div>
+
+  <!--footer-->
+  <!-- Social Media Section -->
+<section class="social-section">
+  <!--<img src="pics/logo.png" alt="Pymag & Curtin Logo" class="social-logo" />-->
+  <p class="social-title"><strong>Pymag</strong><b style="margin: 0 7px;">+</b><strong>Curtin</strong> on Social Media</p>
+  <div class="social-icons">
+    <div class="social-icon"><img src="pics/Linkedin.png" alt="LinkedIn" /><span class="social-label">LinkedIn</span></div>
+      <div class="social-icon"><img src="pics/Youtube.png" alt="YouTube" /><span class="social-label">YouTube</span></div>
+      <div class="social-icon"><img src="pics/Instagram.png" alt="Instagram" /><span class="social-label">Instagram</span></div>
+      <div class="social-icon"><img src="pics/Facebook.png" alt="Facebook" /><span class="social-label">Facebook</span></div>
+      <div class="social-icon"><img src="pics/X.png" alt="X" /><span class="social-label">X</span></div>
+      <div class="social-icon"><img src="pics/Wechat.png" alt="WeChat" /><span class="social-label">WeChat</span></div>
+    </div>
+</section>
+
+  <!-- Gray Footer Section -->
+<div class="footer-accurate">
+  <div class="footer-cols-wrapper">
+    <div class="footer-col company">
+      <div class="footer-heading">Company</div>
+      <div>Career</div>
+      <div>Media</div>
+      <div>Sustainability</div>
+      <div>About</div>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-heading">Industries</div>
+      <a href="pymag.html">Textile Effects</a>
+      <a href="curtin.html">Leather Auxiliaries</a>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-heading">Information</div>
+      <div>Latest News</div>
+      <div>Multimedia</div>
+      <div>Publications</div>
+      <div>Locations</div>
+    </div>
+
+    <div class="footer-col service">
+      <div class="footer-heading">Service</div>
+      <div>Compliance Hotline</div>
+      <div>Data Protection</div>
+      <div>Procurement</div>
+    </div>
+  </div>
+
+  <div class="footer-note">
+  <div class="copyright-left">
+    <p>Copyright © <strong>Pymag</strong><b style="margin: 0 7px;">+</b><strong>Curtin</strong> 2024. All rights reserved</p>
+  </div>
+ <div class="info-right">
+  <p>
+    <a href="cinfo.html">Company Information</a>&nbsp;•&nbsp;
+    <a href="gp.html">General Purchasing Conditions</a>&nbsp;•&nbsp;
+    <a href="privacy-policy.html">Privacy Policy</a>&nbsp;•&nbsp;
+    <a href="legal.html">Legal Notice</a>
+  </p>
+</div>
+
+</div>
+
+<script>
+  const footer = document.querySelector('.site-footer');
+
+  const footerObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        footer.classList.add('visible');
+      }
+    });
+  }, {
+    threshold: 0.1
+  });
+
+  if (footer) {
+    footerObserver.observe(footer);
+  }
+
+// Header shrink effect
+const header = document.querySelector('.header');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      header.classList.add('shrink');
+    } else {
+      header.classList.remove('shrink');
+    }
+  });
+</script>
+
+</body>
+</html>
+
+

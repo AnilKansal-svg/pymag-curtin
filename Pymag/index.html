@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <title>Pymag+Curtin</title> 
+   
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <img src="pics/logo.png" alt="Pymag+Curtin" class="logo" />
+      <nav class="nav">
+        <a href="pymag.html">Textile Effects </a>
+        <a href="curtin.html">Leather Auxiliaries</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Company</a>
+        <a href="#">Investors</a>
+        <a href="#">Latest</a>
+      </nav>
+      <a href="contact.html"> <button class="contact-btn">Contact us ➜</button></a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-image">
+      <img src="pics/HERO SECTION.png" alt="Pymag+Curtin Hero" style="width: 100%; height: 100%; object-fit: cover;">
+    </div>
+    <div class="hero-content-wrapper" style="text-align: center;">
+      <div class="hero-content">
+        <h1>Welcome to <br> <strong>Pymag</strong><b style="margin: 0 7px;">+</b><strong>Curtin</strong></h1>
+        <p>Innovative solutions for the textile and leather industries</p>
+      </div>
+    </div>
+  </section>
+  
+
+  <!--about section-->
+<div class="intro-section">
+  <img src="pics/about.png" alt="About Us" class="intro-image" />
+
+  <div class="intro-text">
+    <h1>We are <strong>Pymag</strong><b style="margin: 0 7px;">+</b><strong>Curtin</strong></h1>
+    <p>
+      Rooted in Spain and now nourished in India, we are a heritage chemical company
+      with decades of expertise in delivering advanced solutions to the
+      <strong>Textile and Leather Industries</strong>. Built on a legacy of quality,
+      craftsmanship, and performance, our journey began with a commitment to excellence –
+      a promise we continue to uphold across continents.
+    </p>
+    <p>
+      Today, in a bold new avatar, we merge our European roots with Indian innovation
+      to offer a new generation of eco-conscious, high-performance chemical solutions.
+      Our products are designed to meet the evolving needs of global manufacturers,
+      with a focus on sustainability, efficiency, and technological advancement.
+    </p>
+    <div class="read-more">Read More →</div>
+  </div>
+</div>
+<!--our insudtries section-->
+<section class="industries">
+  <h1 class="section-title">Our Industries</h1>
+  <div class="industries-grid">
+    
+    <!-- Card 1 -->
+<div class="industry-card">
+  <div class="industry-image-container">
+    <img id="slideshow1" src="pics/pymagp1.png" class="industry-img" />
+    <div class="banner banner-textile">
+      <img src="pics/logop.png" class="banner-logo" />
+      <span class="banner-text">Textile Products for Chemical Industry</span>
+    </div>
+  </div>
+
+  <div class="card-content">
+    <h3>Small Steps. Big Impact.</h3>
+    <p>
+      With roots in Spain’s textile heritage and growth nourished in the vibrant Indian
+      manufacturing ecosystem, we are proud to offer a comprehensive portfolio of textile
+      chemical solutions that combine tradition, innovation, and responsibility.
+    </p>
+    <a href="pymag.html" class="explore-btn">Explore Now</a>
+  </div>
+</div>
+
+    <!-- Card 2 -->
+    <div class="industry-card">
+  <div class="industry-image-container">
+    <img id="slideshow2" src="pics/curtinp1.png" class="industry-img" />
+    <div class="banner banner-leather">
+      <img src="pics/logoc.png" class="banner-logo" />
+      <img src="pics/foxlogo.png" class="banner-logo-secondary" />
+      <span class="banner-text">Chemical Products for Leather Industry</span>
+    </div>
+  </div>
+
+      <div class="card-content">
+        <h3>Small Steps. Big Impact.</h3>
+        <p>
+          At the intersection of tradition and innovation, we proudly present our advanced
+          leather chemical solutions — born from the rich legacy of Spanish craftsmanship
+          and nurtured in the dynamic, diverse landscape of India.
+        </p>
+        <a href="curtin.html" class="explore-btn">Explore Now</a>
+      </div>
+    </div>
+
+  </div>
+
+  
+</section>
+
+<script>
+  const images1 = [
+    'pics/pymagp1.png',
+    'pics/pymagp2.png',
+    'pics/pymagp3.png',
+    'pics/pymagp4.png',
+    'pics/pymagp5.png',
+    'pics/pymagp6.png',
+  ];
+
+  let index1 = 0;
+  const slideshow1 = document.getElementById('slideshow1');
+
+  setInterval(() => {
+    index1 = (index1 + 1) % images1.length;
+    slideshow1.style.opacity = 1;
+
+    setTimeout(() => {
+      slideshow1.src = images1[index1];
+      slideshow1.style.opacity = 1;
+    }, 500); // Halfway fade-out before next image loads
+  }, 3000); // Change image every 3 seconds
+
+ 
+  const images2 = [
+    'pics/curtinp1.png',
+    'pics/curtinp2.png',
+    'pics/curtinp3.png',
+    'pics/curtinp4.png',
+    'pics/curtinp5.png',
+    'pics/curtinp6.png',
+  ];
+
+  let index2 = 0;
+  const slideshow2 = document.getElementById('slideshow2');
+
+  setInterval(() => {
+    index2 = (index2 + 1) % images2.length;
+    slideshow2.style.opacity = 1;
+
+    setTimeout(() => {
+      slideshow2.src = images2[index2];
+      slideshow2.style.opacity = 1;
+    }, 500);
+  }, 3000);
+</script>
+
+<section class="sustainability-section">
+  <h2 class="sustainability-title">Sustainability</h2>
+  
+  <div class="sustainability-content">
+    <img src="pics/sustainability.png" alt="Sustainability Image" class="sustainability-image" />
+    
+    <div class="sustainability-text">
+      <p class="sustainability-heading">
+        We enhance lives with sustainable innovation.
+      </p>
+      <p class="sustainability-body">
+        At <strong>Pymag</strong><b style="margin: 0 7px;">+</b><strong>Curtin</strong>, we’ve been pushing the boundaries of sustainable innovation for decades, 
+        continually redefining what’s possible for our customers and markets.
+      </p>
+    </div>
+  </div>
+</section>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, {
+    threshold: 0.1
+  });
+
+  const sustainability = document.querySelector('.sustainability-content');
+  if (sustainability) observer.observe(sustainability);
+</script>
+
+<!-- Inspiring Section -->
+<section class="inspiring-section">
+  <h2 class="inspiring-title">Inspiring Progress, Delivering Excellence</h2>
+  <div class="inspiring-content">
+    <div class="inspiring-text">
+      <p>
+        At <strong>Pymag</strong><b style="margin: 0 7px;">+</b><strong>Curtin</strong>, we are committed to driving progress through technical excellence and strategic innovation.
+        Our operations are rooted in deep industry knowledge and a focus on delivering high-performance solutions
+        that enhance the functionality, efficiency, and value of our customers’ products.
+      </p> <br>
+      <p>
+        By integrating advanced technologies with rigorous quality standards, we serve a broad range of industries with
+        precision-engineered materials and color solutions. Our goal is to be a reliable partner in enabling product
+        differentiation, process optimization, and long-term performance across diverse market applications.
+      </p>
+    </div>
+    <img src="pics/inspiring.png" alt="Plant" class="inspiring-image" />
+  </div>
+</section>
+
+<script>
+  // Simple script to show the inspiring section
+  document.addEventListener('DOMContentLoaded', function() {
+    const inspiringSection = document.querySelector('.inspiring-section');
+    if (inspiringSection) {
+      // Make sure the section is visible immediately
+      inspiringSection.style.opacity = '1';
+      inspiringSection.style.transform = 'translateY(0)';
+      
+      // Add a small delay before adding the fade-up class for the animation
+      setTimeout(() => {
+        inspiringSection.classList.add('fade-up');
+      }, 50);
+    }
+  });
+</script>
+
+
+<!-- Social Media Section -->
+<section class="social-section">
+  <!--<img src="pics/logo.png" alt="Pymag & Curtin Logo" class="social-logo" />-->
+  <p class="social-title"><strong>Pymag</strong><b style="margin: 0 7px;">+</b><strong>Curtin</strong> on Social Media</p>
+  <div class="social-icons">
+    <div class="social-icon"><img src="pics/Linkedin.png" alt="LinkedIn" /><span class="social-label">LinkedIn</span></div>
+      <div class="social-icon"><img src="pics/Youtube.png" alt="YouTube" /><span class="social-label">YouTube</span></div>
+      <div class="social-icon"><img src="pics/Instagram.png" alt="Instagram" /><span class="social-label">Instagram</span></div>
+      <div class="social-icon"><img src="pics/Facebook.png" alt="Facebook" /><span class="social-label">Facebook</span></div>
+      <div class="social-icon"><img src="pics/X.png" alt="X" /><span class="social-label">X</span></div>
+      <div class="social-icon"><img src="pics/Wechat.png" alt="WeChat" /><span class="social-label">WeChat</span></div>
+    </div>
+</section>
+
+<!-- Gray Footer Section -->
+<div class="footer-accurate">
+  <div class="footer-cols-wrapper">
+    <div class="footer-col company">
+      <div class="footer-heading">Company</div>
+      <div>Career</div>
+      <div>Media</div>
+      <div>Sustainability</div>
+      <div>About</div>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-heading">Industries</div>
+      <a href="pymag.html">Textile Effects</a>
+      <a href="curtin.html">Leather Auxiliaries</a>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-heading">Information</div>
+      <div>Latest News</div>
+      <div>Multimedia</div>
+      <div>Publications</div>
+      <div>Locations</div>
+    </div>
+
+    <div class="footer-col service">
+      <div class="footer-heading">Service</div>
+      <div>Compliance Hotline</div>
+      <div>Data Protection</div>
+      <div>Procurement</div>
+    </div>
+  </div>
+
+  <div class="footer-note">
+  <div class="copyright-left">
+    <p>Copyright © <strong>Pymag</strong><b style="margin: 0 7px;">+</b><strong>Curtin</strong> 2024. All rights reserved</p>
+  </div>
+ <div class="info-right">
+  <p>
+    <a href="cinfo.html">Company Information</a>&nbsp;•&nbsp;
+    <a href="gp.html">General Purchasing Conditions</a>&nbsp;•&nbsp;
+    <a href="privacy-policy.html">Privacy Policy</a>&nbsp;•&nbsp;
+    <a href="legal.html">Legal Notice</a>
+  </p>
+</div>
+
+</div>
+
+
+<script>
+  const footer = document.querySelector('.site-footer');
+
+  const footerObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        footer.classList.add('visible');
+      }
+    });
+  }, {
+    threshold: 0.1
+  });
+
+  if (footer) {
+    footerObserver.observe(footer);
+  }
+
+  // Header shrink effect
+  const header = document.querySelector('.header');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      header.classList.add('shrink');
+    } else {
+      header.classList.remove('shrink');
+    }
+  });
+</script>
+
+</body>
+</html>
